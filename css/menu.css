@@ -1,0 +1,163 @@
+.info{
+    text-align: center;
+}
+.info >ul{
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    background-color: coral;
+    height: 80px;
+    align-items: center;
+    border-bottom-right-radius: 20px;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+.info> ul >li {
+    display: inline-block;
+    position: relative;
+    margin: 10px;
+}
+.info > ul> li>a{
+    display: block;
+    text-decoration: none;
+    font-size: larger;
+    color: rgb(16, 15, 15);
+    padding: 10px;
+    line-height: 40px;
+}
+.info > ul>li>a:hover{
+    color:yellow;
+    text-decoration:underline;
+}
+.info > ul>li>a:active{
+    color:blue;
+    text-decoration:underline;
+}
+.info > ul > li> ul{
+    position: absolute;
+    top: 100%;
+    left: 0;
+    font-size: 20px;
+    background-color: white;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    width: 200px;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.2);
+    display: none;
+    z-index: 1000;
+}
+.info> ul >ul > li {
+    display: block;
+    width: 100%;
+}
+.info > ul> li> ul >li > a{
+    display: block;
+    padding: 5px;
+    font-size: 20px;
+    color: orangered;
+    text-decoration: none;
+}
+.info > ul> li > ul> li:hover > a{
+    background-color:orange;
+    color:white;
+}
+.info > ul> li > ul> li > a:hover{
+    color: rgb(81, 255, 0);
+    text-decoration: underline;
+}
+.info >ul >li:hover > ul {
+    display: block;
+
+}
+.sdt {
+    background-color:yellow;
+    height:30px;
+    font-size: 25px;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    padding: 5px;
+}
+.info> .star1{
+    position:absolute;
+    width:50px;
+    height:50px;
+    margin:auto;
+    top:30px;
+    left:400px;
+}
+.info > .star12{
+    position:absolute;
+    width:50px;
+    height:50px;
+    margin:auto;
+    top:30px;
+    right:400px;
+}
+.info > iframe{
+    position:absolute;
+    left:50px;
+    top:50px;
+}
+
+.info > .search-container {
+    position:absolute;
+    top:40px;
+    right:250px;
+    display:flex;
+    width: 200px;
+    justify-content:right;
+    margin: auto;
+}
+  
+.search-container form {
+    display: flex;
+    align-items: center;
+    width: 40%;
+    max-width: 300px;
+}
+  
+.search-input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-right: none;
+    border-radius: 5px 0 0 5px;
+    font-size: 16px;
+    outline: none;
+}
+  
+.search-input:focus {
+    border-color: #2196f3;
+    box-shadow: 0 0 5px rgba(33, 150, 243, 0.5);
+}
+  
+.search-button {
+    padding: 10px 20px;
+    border: 1px solid #2196f3;
+    background-color: #2196f3;
+    color: #fff;
+    border-radius: 0 5px 5px 0;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+  
+.search-button:hover {
+    background-color: #1976d2;
+}
+
+.account{
+    position:absolute;
+    right:30px;
+    top:250px;
+    font-size:25px;
+    background-color: rgba(0, 255, 225, 0.962);
+    padding: 15px;
+    border-bottom-right-radius: 30px;
+    border-top-left-radius: 30px;
+}

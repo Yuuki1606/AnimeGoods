@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/menu.css">
+    <title>Document</title>
+    <style>
+        body{
+            background-color:white;
+        }
+        img{
+            width:30px;
+            height:40px;
+        }
+        h1{
+            background-color:orange;
+            width:200px;
+            height:30px;
+            padding-top:6px;
+        }
+        .container{
+            margin:auto;
+            position:absolute;
+            left:400px;
+        }
+        table{
+            text-align: center;
+
+        }
+        tr,th,td{
+            border-bottom: 1px solid lightgray;
+        }
+       .left{
+        width: 60%;
+        padding: 20px 0;
+       }
+       .right{
+        width: 40%;
+        padding: 20px 0 20px 50px ;
+       }
+        .left img{
+        width: 70%;
+        height:70px;
+       }
+       td:nth-child(1){
+        width: 25%;
+       }
+       td:nth-child(2){
+        width: 10%;
+       }
+       td:nth-child(2)>input[type="number"]{
+        width: 80%;
+       }
+       .table
+       {
+        text-align: left;
+       }
+       .table td,.table th,.table tr
+       {
+        border: 0;
+       }
+       .table td, .table th
+       {
+        height: 30px;
+       }
+       .table >tr:nth-child(1) th
+       {
+        border-bottom: 1px solid rgb(232, 25, 25);
+       }
+       .table button
+       {
+        width: 100%;
+        background-color: red;
+        padding: 10px 0;
+        border: 0;
+        color: white;
+       }
+    </style>
+    
+</head>
+<body>
+    <nav class="info">
+        <ul>
+            <li><a href="index.html">Trang chủ</a></li>
+            <li><a href="gioithieu.html">Giới thiệu</a></li>
+            <li>
+                <a href="mail.html">Liên hệ</a>
+                <ul>
+                    <li><a href="#">Phone: 09xxx745xx</a></li>
+                    <li><a href="#">Email: ani@123.com</a></li>
+                </ul>
+            </li>
+        </ul>
+        <div class="container">
+            <h1 class="mb-20">GIỎ HÀNG</h1>
+            <div class="row">
+                <div class="left">
+                    <table class="mb-20">
+                        <tr>
+                            <th>Sản phầm</th>
+                            <th>Số lượng</th>
+                            <th>Đon giá</th>
+                            <th>Thành tiền</th>
+                            <th>Thao tác</th>
+                        </tr>
+                        <tr>
+                            <td><img src="image/sakurastaff.jpg" alt=""></td>
+                            <td><input type="number" name="" id="" min="1" value="1"></td>
+                            <td>200000</td>
+                            <td>200000</td>
+                            <td><button><i class="fa-solid fa-trash">Xóa</i></button></td>
+                        </tr>
+                        <tr>
+                            <td><img src="image/kero.webp" alt=""></td>
+                            <td><input type="number" name="" id="" min="1" value="1"></td>
+                            <td>200000</td>
+                            <td>200000</td>
+                            <td><button><i class="fa-solid fa-trash">Xóa</i></button></td>
+                        </tr>
+                    </table>
+                    <div class="mb-20">
+                        <button><a href="index.html">TIẾP TỤC MUA HÀNG</a> </button>
+                        <button>XÓA TOÀN BỘ GIỎ HÀNG</button>
+                    </div>
+                </div>
+                <div class="right">
+                    <table class="table">
+                        <tr>
+                            <th colspan="2">CỘNG GIỎ HÀNG</th>
+                        </tr>
+                        <tr>
+                            <td>Tạm tính</td>
+                            <td>400000</td>
+                        </tr>
+                        <tr>
+                            <td>Giao hàng</td>
+                        </tr>
+                        <tr>
+                            <td><input type="radio" name="gh" id="" checked >ship:20000</td>
+                        </tr>
+                        <tr>
+                            <td><input type="radio" name="gh" id="" >nhận tại cữa hàng</td>
+                        </tr>
+                        <tr>
+                            <td colspan="2">Vận chuyển đến S, đường TH3, TP.P</td>
+                        </tr>
+                        <tr>
+                            <td>Tổng tiền</td>
+                            <td>420000</td>
+                        </tr>
+                        <tr>
+                            <td colspan="2"><button>TIẾN HÀNH THANH TOÁN</button></td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+        </div>
+</body>
+</html>

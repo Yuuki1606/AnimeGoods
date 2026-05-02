@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .register-form {
+            background: white;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            width: 400px;
+            margin:auto;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #ccc;
+            border-radius: 3px;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"] {
+            margin-right: 10px;
+        }
+
+        .btn-submit {
+            width: 100%;
+            padding: 10px;
+            background-color: orangered;
+            color: white;
+            border: none;
+            border-radius: 3px;
+            cursor: pointer;
+        }
+
+        .btn-submit:hover {
+            background-color: darkorange;
+        }
+    </style>
+</head>
+<body>
+    <form action="register.php" method="post" enctype="multipart/form-data" class="register-form">
+        <h2>Đăng Ký</h2>
+
+        <div class="form-group">
+            <label for="fullname">Họ và tên:</label>
+            <input type="text" id="fullname" name="fullname" class="form-control" required>
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" class="form-control" required>
+        </div>
+
+        <div class="form-group">
+            <label>Giới tính:</label>
+            <input type="radio" name="gender" value="Nam" checked> Nam
+            <input type="radio" name="gender" value="Nữ"> Nữ
+        </div>
+
+        <div class="form-group">
+            <label>Sở thích:</label>
+            <input type="checkbox" name="hobby" value="Du lịch" > Du lịch
+            <input type="checkbox" name="hobby" value="Thể thao"> Thể thao
+            <input type="checkbox" name="hobby" value="Âm nhạc"> Âm nhạc
+        </div>
+
+        <div class="form-group">
+            <label for="nationality">Quốc tịch:</label>
+            <select id="nationality" name="nationality" class="form-control">
+                <option value="VietNam" selected>Việt Nam</option>
+                <option value="USA">Mỹ</option>
+                <option value="UK">Anh</option>
+                <option value="France">Pháp</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="avatar">Ảnh đại diện:</label>
+            <input type="file" id="avatar" name="avatar" class="form-control">
+        </div>
+
+        <div class="form-group">
+            <button type="submit" class="btn-submit">Đăng Ký</button>
+        </div>
+    </form>
+</body>
+</html>

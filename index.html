@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Animemory</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/menu.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css">
+</head>
+<body>
+  <nav class="info">
+        <ul>
+            <li><a href="giohang.html">🛒 Giỏ hàng</a></li>
+            <li><a href="#">Trang chủ</a></li>
+            <li><a href="gioithieu.html">Giới thiệu</a></li>
+            <li>
+                <a href="mail.html">Liên hệ</a>
+                <ul>
+                    <li><a href="#">Phone: 09xxx745xx</a></li>
+                    <li><a href="#">Email: ani@123.com</a></li>
+                </ul>
+            </li>
+        </ul>
+        <img class="star1" src="image/yellow-star.webp">
+        <img class="star12" src="image/yellow-star.webp">
+        <div class="search-container">
+            <form action="#" method="get">
+              <input type="text" name="query" placeholder="Tìm gì tìm lẹ lên..." class="search-input">
+              <button type="submit" class="search-button">Tìm</button>
+            </form>
+        </div>
+    </nav>
+    <div class="account">
+      <a href="login.html">Đăng nhập</a> |
+      <a href="sign.html">Đăng ký</a>
+    </div>
+    <div id="timer"></div>
+  <br>
+  <header>
+    <h1>Animemory</h1>
+  </header>
+
+    <div id="image-slider" class="splide">
+        <div class="splide__track">
+		    <ul class="splide__list">
+			    <li class="splide__slide">
+				    <img src="image/space-1920x1200-background-wallpaper-preview.jpg">
+                </li>
+			    <li class="splide__slide">
+				    <img src="image/anime-genshin-impact-tat-tan-tat-thong-tin-ban-can-biet-230621034526.webp">
+			    </li>
+			    <li class="splide__slide">
+				    <img src="image/thumb-1920-1202447.png">
+			    </li>
+		    </ul>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"></script>
+    <script>
+      document.addEventListener( 'DOMContentLoaded', function () {
+        new Splide( '#image-slider' ).mount();
+      } );
+    </script>
+
+  <section class="products">
+    <div class="product" onclick="showProductModal('Figure Chibi Miku Cute', 'Mô hình cao 30cm, ngang 25cm, Xuất sứ: Nhật Bản', '1.445.000đ', ['image/chibimikufig.webp', 'image/chibimikufig.webp'])" onmouseover="highlight(this)" onmouseout="unhighlight(this)">
+      <img src="image/chibimikufig.webp" alt="Product 1" style="height:200px">
+      <h3>SEGA Figure Cute Chibi Miku</h3>
+      <p>Giá: 1.445.000đ</p>
+      <button onclick="event.stopPropagation(); addToCart(this)">Thêm vào giỏ</button>
+    </div>
+ 
+    <div class="product" onclick="showProductModal('Figure Chibi Miku cầm hành tây', 'Mô hình cao 20cm, ngang 30cm, Xuất sứ: Nhật Bản','1.300.000đ', ['image/chibimikufig1.webp', 'image/chibimikufig1.webp'])" onmouseover="highlight(this)" onmouseout="unhighlight(this)">
+      <img src="image/chibimikufig1.webp" alt="Product 2" style="height:200px">
+      <h3>Figure Chibi Miku cầm hành tây</h3>
+      <p>Giá: 1.300.000đ</p>
+      <button onclick="event.stopPropagation(); addToCart(this)">Thêm vào giỏ</button>
+    </div>
+
+    <div class="product" onclick="showProductModal('Chibi Venti siêu siêu cute', 'Mô hình cao 35cm, ngang 40cm, Xuất sứ: Trung Quốc','4.000.000đ', ['image/chibiventi.jpg', 'image/chibiventi.jpg'])" onmouseover="highlight(this)" onmouseout="unhighlight(this)">
+      <img src="image/chibiventi.jpg" alt="Product 3" style="height:200px">
+      <h3>Figure Chibi Venti siêu siêu cute</h3>
+      <p>Giá: 4.000.000đ</p>
+      <button onclick="event.stopPropagation(); addToCart(this)">Thêm vào giỏ</button>
+    </div>
+
+    <div class="product" onclick="showProductModal('Mô hinh Kero-Sakura thủ lĩnh thẻ bài', 'Mô hình cao 30cm, ngang 25cm, Xuất sứ: Nhật Bản','2.000.000đ', ['image/kero.webp', 'image/kero.webp'])" onmouseover="highlight(this)" onmouseout="unhighlight(this)">
+      <img src="image/kero.webp" alt="Product 4" style="height:200px">
+      <h3>Mô hinh Kero-Sakura thủ lĩnh thẻ bài</h3>
+      <p>Giá: 2.000.000đ</p>
+      <button onclick="event.stopPropagation(); addToCart(this)">Thêm vào giỏ</button>
+    </div>
+
+    <div class="product" onclick="showProductModal('Mô hình Miku phiên bản giới hạn', 'Mô hình cao 45cm, ngang 30cm, Xuất sứ: Hàn Quốc','3.000.000đ', ['image/mikufig1.jpg', 'image/mikufig1.jpg'])" onmouseover="highlight(this)" onmouseout="unhighlight(this)">
+      <img src="image/mikufig1.jpg" alt="Product 5" style="height:200px">
+      <h3>Mô hình Miku phiên bản giới hạn</h3>
+      <p>Giá: 3.000.000đ</p>
+      <button onclick="event.stopPropagation(); addToCart(this)">Thêm vào giỏ</button>
+    </div>
+
+    <div class="product" onclick="showProductModal('Quyền trượng Sakura thủ lĩnh thẻ bài', 'Mô hình dài 1m, Xuất sứ: Nhật Bản','2.000.000đ', ['image/sakurastaff.jpg', 'image/sakurastaff.jpg'])" onmouseover="highlight(this)" onmouseout="unhighlight(this)">
+      <img src="image/sakurastaff.jpg" alt="Product 6" style="width:230px; height:200px">
+      <h3>Quyền trượng Sakura thủ lĩnh thẻ bài</h3>
+      <p>Giá: 2.000.000đ</p>
+      <button onclick="event.stopPropagation(); addToCart(this)">Thêm vào giỏ</button>
+    </div>
+  </section>
+
+    <section class="products">
+    <div class="product" onclick="showProductModal('Figure Genshin Impact -Venti', 'Mô hình cao 40cm, ngang 10cm, Xuất sứ: Trung Quốc', '1.445.000đ', ['image/E1073278_1.jpg', 'image/E1073278_1.jpg'])" onmouseover="highlight(this)" onmouseout="unhighlight(this)">
+      <img src="image/E1073278_1.jpg" alt="Product 1" style="height:200px">
+      <h3>Figure Genshin Impact -Venti</h3>
+      <p>Giá: 1.500.000đ</p>
+      <button onclick="event.stopPropagation(); addToCart(this)">Thêm vào giỏ</button>
+    </div>
+ 
+    <div class="product" onclick="showProductModal('Figure Sakura thủ lĩnh thẻ bài', 'Mô hình cao 20cm, ngang 30cm, Xuất sứ: Nhật Bản','1.300.000đ', ['image/sakuracon.webp', 'image/sakuracon.webp'])" onmouseover="highlight(this)" onmouseout="unhighlight(this)">
+      <img src="image/sakuracon.webp" alt="Product 2" style="height:200px">
+      <h3>Figure Sakura thủ lĩnh thẻ bài</h3>
+      <p>Giá: 1.000.000đ</p>
+      <button onclick="event.stopPropagation(); addToCart(this)">Thêm vào giỏ</button>
+    </div>
+
+    <div class="product" onclick="showProductModal('Figure Genshin Impact Venti siêu siêu cute', 'Mô hình cao 35cm, ngang 40cm, Xuất sứ: Trung Quốc','4.000.000đ', ['image/1.png', 'image/1.png'])" onmouseover="highlight(this)" onmouseout="unhighlight(this)">
+      <img src="image/1.png" alt="Product 3" style="height:200px">
+      <h3>Figure Genshin Impact Venti cute</h3>
+      <p>Giá: 3.500.000đ</p>
+      <button onclick="event.stopPropagation(); addToCart(this)">Thêm vào giỏ</button>
+    </div>
+
+    <div class="product" onclick="showProductModal('Mô hình Sakura thủ lĩnh thẻ bài', 'Mô hình cao 30cm, ngang 25cm, Xuất sứ: Nhật Bản','2.000.000đ', ['image/51Qz-fnE5ML.jpg', 'image/51Qz-fnE5ML.jpg'])" onmouseover="highlight(this)" onmouseout="unhighlight(this)">
+      <img src="image/51Qz-fnE5ML.jpg" alt="Product 4" style="width:205px;height:200px">
+      <h3>Mô hình Sakura thủ lĩnh thẻ bài</h3>
+      <p>Giá: 2.000.000đ</p>
+      <button onclick="event.stopPropagation(); addToCart(this)">Thêm vào giỏ</button>
+    </div>
+
+    <div class="product" onclick="showProductModal('Mô hình Venti phiên bản giới hạn', 'Mô hình cao 45cm, ngang 30cm, Xuất sứ: Hàn Quốc','3.000.000đ', ['image/genshin-impact-venti-3d-model-011144e389.jpg', 'image/genshin-impact-venti-3d-model-011144e389.jpg'])" onmouseover="highlight(this)" onmouseout="unhighlight(this)">
+      <img src="image/genshin-impact-venti-3d-model-011144e389.jpg" alt="Product 5" style="height:200px">
+      <h3>Mô hình Venti phiên bản giới hạn</h3>
+      <p>Giá: 3.000.000đ</p>
+      <button onclick="event.stopPropagation(); addToCart(this)">Thêm vào giỏ</button>
+    </div>
+
+    <div class="product" onclick="showProductModal('Genshin Impact Figure Chibi Venti siêu siêu cutes', 'Mô hình dài 1m, Xuất sứ: Trung Quốc','6.000.000đ', ['image/20241208_cqjpOTmCYi.jpeg', 'image/20241208_lu6NSQoxf6.jpeg'])" onmouseover="highlight(this)" onmouseout="unhighlight(this)">
+      <img src="image/20241208_GUwb5zu9Gj.jpeg" alt="Product 6" style="width:200px; height:200px">
+      <h3>Genshin Impact Figure Chibi Venti siêu siêu cute</h3>
+      <p>Giá: 2.000.000đ</p>
+      <button onclick="event.stopPropagation(); addToCart(this)">Thêm vào giỏ</button>
+    </div>
+  </section>
+
+  <br>
+  <div id="productModal" class="modal">
+  <div class="modal-content">
+    <span class="close-button" onclick="closeModal('productModal')">&times;</span>
+    <h2 id="modalProductName"></h2>
+    <div id="modalImageSlider" class="splide">
+      <div class="splide__track">
+        <ul class="splide__list" id="modalImageContainer">
+        </ul>
+      </div>
+    </div>
+    <p id="modalProductPrice"></p>
+    <p id="modalProductDescription"></p>
+    <button id="modalAddToCartButton">Thêm vào giỏ</button>
+  </div>
+</div>
+
+  <div id="checkoutModal" class="modal">
+    <div class="modal-content">
+      <span class="close-button" onclick="closeModal('checkoutModal')">&times;</span>
+      <h2>Xác nhận đơn hàng</h2>
+      <hr>
+      <h3>Sản phẩm của bạn:</h3>
+      <div id="checkoutItemsSummary"></div>
+      <hr>
+      <p><strong>Tổng tiền:</strong> <span id="checkoutTotal"></span></p>
+      <hr>
+      <h3>Vui lòng nhập thông tin nhận hàng:</h3>
+      <input type="text" id="checkoutName" placeholder="Họ và tên">
+      <input type="text" id="checkoutAddress" placeholder="Địa chỉ nhận hàng">
+      <div class="modal-actions">
+        <button id="placeOrderBtn" onclick="processOrder()">Đặt hàng</button>
+        <button class="cancel-btn" onclick="closeModal('checkoutModal')">Hủy</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="orderConfirmationModal" class="modal">
+    <div class="modal-content">
+      <span class="close-button" onclick="closeModal('orderConfirmationModal')">&times;</span>
+      <h2>Đặt hàng thành công!</h2>
+      <p>Đơn hàng của bạn sẽ được đóng gói và vận chuyển sớm nhất có thể!</p>
+      <p>Cảm ơn bạn đã mua hàng &lt;3</p>
+      <hr>
+      <h3>Thông tin đơn hàng của bạn:</h3>
+      <p><strong>Họ tên:</strong> <span id="orderConfirmName"></span></p>
+      <p><strong>Địa chỉ:</strong> <span id="orderConfirmAddress"></span></p>
+      <p><strong>Sản phẩm đã đặt:</strong> <span id="orderConfirmItems"></span></p>
+      <hr>
+      <p><strong>Tổng tiền:</strong> <span id="orderConfirmTotal"></span></p>
+      <button onclick="closeModal('orderConfirmationModal')">Đóng</button>
+    </div>
+  </div>
+
+  <div id="addToCartSuccessModal" class="modal">
+    <div class="modal-content">
+      <span class="close-button" onclick="closeModal('addToCartSuccessModal')">&times;</span>
+      <h2>Thêm vào giỏ hàng thành công!</h2>
+      <p>Sản phẩm đã được thêm vào giỏ hàng của bạn.</p>
+      <button onclick="closeModal('addToCartSuccessModal')">Tiếp tục mua sắm</button>
+    </div>
+  </div>
+
+  <div id="infoMessageModal" class="modal">
+    <div class="modal-content">
+      <span class="close-button" onclick="closeModal('infoMessageModal')">&times;</span>
+      <h2 id="infoMessageTitle"></h2>
+      <p id="infoMessageText"></p>
+      <button onclick="closeModal('infoMessageModal')">Đóng</button>
+    </div>
+  </div>
+
+  <br>
+  <div id="cart"></div>
+  <br>
+  <div id="location"></div>
+  <br>
+
+  <audio id="sound" src="media/spacebar-tap-376870.mp3"></audio>
+
+    <div class="star-rating">
+        <span class="star" data-value="1">&#9733;</span>
+        <span class="star" data-value="2">&#9733;</span>
+        <span class="star" data-value="3">&#9733;</span>
+        <span class="star" data-value="4">&#9733;</span>
+        <span class="star" data-value="5">&#9733;</span>
+    </div>
+    <div id="rating-output" style="margin-top: 10px;"></div>
+
+  <script src="js/main.js"></script>
+  <script src="js/rate.js"></script>
+  <script src="js/validate.js"></script>
+  <br>
+      <footer>
+        <div class="container">
+            <div class="cot">
+                <h3>Thông tin liên hệ</h3>
+                <p>📞 Hotline: 097xx33xxx</p>
+                <p>📧 Email: support@animemory.com</p>
+                <p>📍 Địa chỉ: xx Đường xxx, TP.HCM</p>
+            </div>
+    
+            <div class="cot">
+                <h3>Liên kết nhanh</h3>
+                <ul>
+                    <li><a href="index.html">🏠 Trang chủ</a></li>
+                        <br>
+                    <li><a href="gioithieu.html">ℹ️ Giới thiệu</a></li>
+                        <br>
+                    <li><a href="mail.html">📞 Liên hệ</a></li>
+                </ul>
+            </div>
+    
+            <div class="cot">
+                <h3>Theo dõi chúng tôi</h3>
+                <p>Facebook</p>
+                <p>Instagram</p>
+                <p>Twitter</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
